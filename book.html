@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Book Cab</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<div class="card">
+
+<h2>Book Ride</h2>
+
+<input id="pickup" placeholder="Pickup Location">
+<input id="drop" placeholder="Drop Location">
+<input id="distance" type="number" placeholder="Distance (km)">
+
+<select id="cabType">
+<option>Mini</option>
+<option>Sedan</option>
+<option>SUV</option>
+</select>
+
+<button onclick="bookRide()">Book Cab</button>
+
+<p id="fare"></p>
+
+</div>
+
+<div class="map">
+
+<div class="pickup">📍</div>
+
+<img src="image/car.png" id="rideCar">
+
+<div class="drop">🏁</div>
+
+</div>
+
+<script src="js/booking.js"></script>
+
+</body>
+</html>

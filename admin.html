@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Admin Dashboard</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<h2>Admin Dashboard</h2>
+
+<div id="adminRides"></div>
+
+<script>
+
+let rides = JSON.parse(localStorage.getItem("ucab_rides")) || []
+
+let container = document.getElementById("adminRides")
+
+rides.forEach(r => {
+
+let div = document.createElement("div")
+
+div.className="ride"
+
+div.innerHTML =
+`
+Pickup: ${r.pickup} <br>
+Drop: ${r.drop} <br>
+Cab: ${r.cab} <br>
+Fare: ₹${r.fare}
+`
+
+container.appendChild(div)
+
+})
+
+</script>
+
+</body>
+</html>
